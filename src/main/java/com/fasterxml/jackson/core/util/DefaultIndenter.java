@@ -36,6 +36,7 @@ public class DefaultIndenter
     private final char[] indents;
     private final int charsPerLevel;
     private final String eol;
+    private final String indent;
 
     /**
      * Indent with two spaces and the system's default line feed
@@ -60,6 +61,7 @@ public class DefaultIndenter
         }
 
         this.eol = eol;
+        this.indent = new String(indents, 0, charsPerLevel);
     }
     
     public DefaultIndenter withLinefeed(String lf)
@@ -100,6 +102,6 @@ public class DefaultIndenter
     }
     
     public String getIndent() {
-        return new String(indents, 0, charsPerLevel);
+        return indent;
     }
 }
