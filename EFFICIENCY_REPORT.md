@@ -53,7 +53,7 @@ if ((input == null) || input.length() == 0) {
 }
 ```
 
-**Impact:** While this is a minor issue, using `.isEmpty()` is more idiomatic and potentially slightly more efficient in modern JVMs.
+**Impact:** While this is a minor issue, using `.isEmpty()` is more idiomatic and improves code readability. There is no performance difference in modern JVMs.
 
 **Recommendation:** Use `input.isEmpty()` instead of `input.length() == 0`.
 

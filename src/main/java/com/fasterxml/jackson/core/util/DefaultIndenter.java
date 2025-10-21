@@ -61,7 +61,7 @@ public class DefaultIndenter
         }
 
         this.eol = eol;
-        this.indent = indent;
+        this.indent = new String(indents, 0, charsPerLevel);
     }
     
     public DefaultIndenter withLinefeed(String lf)
